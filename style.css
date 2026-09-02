@@ -1,3 +1,4 @@
+ ahmedheikal339-create-patch-1
 header{
     background-color: rgb(255, 255, 255);
     display:flex;
@@ -69,3 +70,134 @@ header{
     }
     
 }
+=======
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Smooch+Sans:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Math&family=Rubik:ital,wght@0,300..900;1,300..900&family=Smooch+Sans:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Math&family=Rubik:ital,wght@0,300..900;1,300..900&family=Smooch+Sans:wght@100..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+.navbar{
+    font-family: "Fredoka", sans-serif;
+}
+.logo {
+    width: 10vw;
+    height: 82px;
+}
+.man{
+    margin-top: 10px;
+    max-width:45%;
+}
+.mor{
+    font-size: 17px;
+    font-weight:bold;
+    position: relative;
+    left:39px;
+    bottom:87px;
+    font-family: "Rubik", sans-serif;
+}
+.mortqa{
+    letter-spacing: 4px;
+    position: relative;
+    left:50px;
+    bottom:105px;
+    font-size: 15;
+    font-family: "Libertinus Math", system-ui;
+}
+.irt{
+    position:relative;
+    bottom:124px;
+    left:41px;
+    font-size: 14px;
+    font-family: "Tajawal", sans-serif;
+
+}
+nav ul li{
+    list-style-type:none;
+    display: inline;
+    position:relative;
+    left:15%;
+    bottom:80px;
+    right: 40px;
+
+}
+#bo{
+    text-decoration: none;
+    color:black;
+    margin-left:2% ;
+    
+}
+nav ul li .img1{
+    position: relative;
+    top:2px;
+    width: 20px;
+    height: auto;
+    margin-right:6px;
+}
+.home{
+    font-size: 19px
+}
+nav ul li .img2{
+    width:20px;
+    position:relative;
+    top:2px;
+    margin-right:6px;
+}
+.about{
+    font-size:19px;
+}
+nav ul li .img3{
+    width:20px;
+    position:relative;
+    top:2px;
+    margin-right:6px;
+}
+.courses{
+    font-size:19px;
+}
+nav ul li .img4{
+    width:21px;
+    position:relative;
+    top:5px;
+    margin-right: 6px;
+}
+.path{
+    font-size:19px;
+}
+nav ul li .img5{
+    width:21px;
+    position:relative;
+    top:1px;
+    margin-right: 6px;
+}
+.contact{
+    font-size: 19px;
+}
+.ad1{
+    position:relative;
+    left:330px;
+    bottom:80px;
+    text-decoration: none;
+    color:black;
+    font-size:18px;
+    border: solid 1px gray; 
+    padding:8px;
+    border-radius: 4px;
+}
+.img6{
+    width:18px;
+
+}
+.ad2{
+    font-size: 16px;
+    text-decoration: none;
+    color:black;
+    background-color: rgb(250, 213, 118); 
+    border: solid 0px ;
+    padding:15px;
+    border-radius: 7px;
+    position:relative;
+    left:370px;
+    bottom:80px;
+}
+
+main
